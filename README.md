@@ -1,4 +1,3 @@
-# Suhil-Shaik
 # Hi, I'm Suhil Shaik 👋
 ### AI & ML Solutions Engineer | Generative AI, RAG & Enterprise Automation
 
